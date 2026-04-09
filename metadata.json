@@ -1,0 +1,5 @@
+{
+  "name": "Tracker Seeder",
+  "description": "BitTorrent Tracker Seeding Simulator for testing and periodic announce simulation.",
+  "requestFramePermissions": []
+}
